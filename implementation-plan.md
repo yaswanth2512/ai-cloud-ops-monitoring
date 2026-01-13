@@ -1,12 +1,12 @@
 # Implementation Plan
 
 ## Phase 1: Cloud Infrastructure
-- AWS Free Tier EC2 setup
-- Configure IAM roles and security groups
+- Launch AWS Free Tier Linux EC2
+- Configure IAM roles and Security Groups
 
 ## Phase 2: Monitoring
 - Install Node Exporter / CloudWatch Agent
-- Configure Prometheus for data collection
+- Configure Prometheus metrics collection
 
 ## Phase 3: Alerting
 - Define alert thresholds
@@ -17,12 +17,14 @@
 - Basic auto-scaling
 
 ## Phase 5: AI Anomaly Detection
-- Historical metric collection
-- Isolation Forest training
-- Integration with monitoring for alerts
+- Collect historical metrics
+- Train Isolation Forest
+- Integrate with monitoring for proactive alerts
 
 ## Phase 6: Visualization
 - Grafana dashboards for real-time metrics
 
 ## Phase 7: Testing & Optimization
-- Simulate failures, measure recovery, optimize thresholds
+- Simulate failures
+- Measure recovery
+- Optimize thresholds and automation scripts
